@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy Policy — AccessiAudit: WCAG 2.2, EAA &amp; ADA Compliance Auditor</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg-l: #f8fafc; --bg-d: #0b1120; --card-l: #ffffff; --card-d: #131c31;
+      --fg-l: #0f172a; --fg-d: #f1f5f9; --border-l: #cbd5e1; --border-d: #293548; --accent-l: #2563eb; --accent-d: #60a5fa;
+      --bg: var(--bg-l); --card: var(--card-l); --fg: var(--fg-l); --border: var(--border-l); --accent: var(--accent-l);
+      @media (prefers-color-scheme: dark) {
+        --bg: var(--bg-d); --card: var(--card-d); --fg: var(--fg-d); --border: var(--border-d); --accent: var(--accent-d);
+      }
+    }
+    body { margin: 0; padding: 40px 20px; background: var(--bg); color: var(--fg); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif; line-height: 1.65; }
+    main { max-width: 760px; margin: 0 auto; background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 36px 40px; }
+    h1 { margin-top: 0; font-size: 27px; }
+    h2 { margin-top: 26px; font-size: 18.5px; color: var(--accent); }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for AccessiAudit: WCAG 2.2, EAA &amp; ADA Compliance Auditor</h1>
+    <p>Last updated: November 28, 2026</p>
+
+    <p>
+      <strong>AccessiAudit</strong> operates strictly on a local, user-initiated architecture. Audited web pages, DOM selectors, compliance findings, and white-label report settings remain exclusively on your computer.
+    </p>
+
+    <h2>1. On-Demand Local Webpage Inspection</h2>
+    <ul>
+      <li>AccessiAudit uses Chrome's <code>activeTab</code> permission so it runs <strong>only</strong> on the tab open when you click the AccessiAudit toolbar icon.</li>
+      <li>All contrast calculations, WCAG 2.2 / EN 301 549 checks, CSV exports, and PDF print views are generated locally in browser memory and stored solely in <code>chrome.storage.local</code> on your device. No webpage content or browsing history is ever transmitted off-device.</li>
+    </ul>
+
+    <h2>2. Optional Agency Pro License Verification</h2>
+    <p>
+      AccessiAudit makes zero external network calls during accessibility scans. The <strong>only</strong> external request occurs if you voluntarily enter a purchased Agency Pro license key in the "Agency Pro" tab and click "Activate":
+    </p>
+    <ul>
+      <li>The extension sends only the <code>product_id</code> and your entered <code>license_key</code> over HTTPS to Gumroad's official License Verification API (<code>https://api.gumroad.com/v2/licenses/verify</code>) to validate your purchase.</li>
+      <li>Your local license status (<code>isPro</code>, license key, purchase email returned by Gumroad, and activation timestamp) is saved locally in <code>chrome.storage.local</code>.</li>
+      <li>See the <a href="https://gumroad.com/privacy" target="_blank" rel="noopener noreferrer">Gumroad Privacy Policy</a> for Gumroad's handling of purchase verification requests.</li>
+    </ul>
+
+    <h2>3. No Analytics, Tracking, or Data Sales</h2>
+    <ul>
+      <li>AccessiAudit includes zero analytics SDKs, telemetry, or tracking pixels.</li>
+      <li>We do not sell, rent, or share user data with third parties, and we never use data for advertising, profiling, creditworthiness, or lending purposes.</li>
+    </ul>
+
+    <h2>4. User Deletion Controls &amp; Limited Use Compliance</h2>
+    <p>
+      Uninstalling AccessiAudit permanently deletes all locally stored preferences and cached audit data. AccessiAudit complies strictly with the Chrome Web Store User Data Policy, including the Limited Use requirements.
+    </p>
+
+    <h2>5. Contact</h2>
+    <p>Email: <a href="mailto:ali.uyanik6@gmail.com">ali.uyanik6@gmail.com</a></p>
+  </main>
+</body>
+</html>
